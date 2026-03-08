@@ -2,5 +2,5 @@
 .venv/
 # Environment variables
 .env
-
+#logovi
 logs/
