@@ -1,0 +1,7 @@
+pandas
+requests
+requests-cache
+retry-requests
+openmeteo-requests
+python-dotenv
+psycopg2-binary
